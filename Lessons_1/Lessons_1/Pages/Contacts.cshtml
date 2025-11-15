@@ -1,0 +1,74 @@
+﻿@page
+@model Lessons_1.Pages.ContactsModel
+@{
+    ViewData["Title"] = "Contacts";
+    var name = "Danil";
+    var lastName = "Turasov";
+    var email = "danil@gmail.com";
+    var phone = "+1234567890";
+    var livesIn = "Kharkivska oblast, Ukraine";
+    var languages = "Ukrainian, Russian";
+    var avatar = "/img/progAvatar.png";
+    var desc = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vehicula, justo a pulvinar aliquet, elit sapien placerat eros, non gravida turpis lorem eget arcu. Suspendisse potenti. Integer volutpat tristique risus, id fermentum libero elementum vitae. Nullam malesuada, eros et tincidunt fringilla, libero justo pulvinar sapien, eget porttitor est nisi quis metus. Proin a sodales dolor. Vivamus lobortis, lacus vel dapibus elementum, lacus arcu ullamcorper nulla, vitae interdum enim ligula vitae turpis. Aliquam erat volutpat. Cras interdum laoreet justo, id tristique risus egestas ut. Phasellus ut sollicitudin nibh. In mattis, magna ac tristique blandit, mi orci dapibus arcu, id porttitor urna erat non lectus. Pellentesque id sem id nibh posuere malesuada. Duis semper dignissim nibh, sit amet malesuada felis facilisis nec. Curabitur non facilisis nulla. Fusce malesuada ligula velit, sed suscipit urna consequat sit amet. Integer blandit erat vel neque consectetur, vel varius dolor suscipit.";
+
+}
+
+<h1>@ViewData["Title"]</h1>
+<div class="page-contact">
+    <div class="contact">
+        <div class="contact-img-info">
+            <img src="@avatar" alt="Alternate Text" width="200" class="avatar" />
+        </div>
+
+        <div class="contact-text-info">
+            <p class="contact-info-item"><strong>Name:</strong> @name @lastName</p>
+            <p class="contact-info-item"><strong>Email:</strong> <a href="mailto:@email">@email</a></p>
+            <p class="contact-info-item"><strong>Phone:</strong> <a href="tel:@phone">@phone</a></p>
+            <p class="contact-info-item"><strong>Location:</strong> @livesIn</p>
+            <p class="contact-info-item"><strong>Languages:</strong> @languages</p>
+
+        </div>
+
+    </div>
+    <p class="contact-info-item"><strong>Description: </strong>@desc</p>
+</div>
+
+
+
+@* style *@
+
+@section Styles {
+    <style>
+        .page-contact {
+            border: 4px dotted black;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .avatar {
+            display: inline-block;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .contact-text-info {
+            display: flex;
+            justify-content: center;
+            align-items: start;
+            flex-wrap: wrap;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .contact-info-item {
+            border: 2px double grey;
+            padding: 5px;
+            margin: 0;
+            margin-top: 5px;
+        }
+    </style>
+}

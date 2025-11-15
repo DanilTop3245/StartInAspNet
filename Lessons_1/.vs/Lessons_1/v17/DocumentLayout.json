@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AspDotNetITStep\\Lessons_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|d:\\aspdotnetitstep\\lessons_1\\lessons_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|solutionrelative:lessons_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|d:\\aspdotnetitstep\\lessons_1\\lessons_1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|solutionrelative:lessons_1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|d:\\aspdotnetitstep\\lessons_1\\lessons_1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|solutionrelative:lessons_1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|d:\\aspdotnetitstep\\lessons_1\\lessons_1\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|solutionrelative:lessons_1\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|d:\\aspdotnetitstep\\lessons_1\\lessons_1\\pages\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68793119-D0F1-4C07-80EA-59AA733E10D2}|Lessons_1\\Lessons_1.csproj|solutionrelative:lessons_1\\pages\\contacts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Lessons_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Lessons_1\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-15T16:20:25.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Lessons_1\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Lessons_1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-15T16:15:04.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Lessons_1\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Lessons_1\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T12:39:40.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contacts.cshtml",
+              "DocumentMoniker": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Contacts.cshtml",
+              "RelativeDocumentMoniker": "Lessons_1\\Pages\\Contacts.cshtml",
+              "ToolTip": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Contacts.cshtml",
+              "RelativeToolTip": "Lessons_1\\Pages\\Contacts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T12:44:37.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Lessons_1\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\AspDotNetITStep\\Lessons_1\\Lessons_1\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Lessons_1\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T12:29:40.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
